@@ -326,5 +326,13 @@
     "a": "Fix it",
     "b": "Walk away",
     "videoId": "YjRKr2Wdbyc"
+  },
+  {
+    "date": "2026-11-28",
+    "item": "hive-infiltration",
+    "question": "You wake inside a machine hive. Do you push forward or find a way back?",
+    "a": "Push forward",
+    "b": "Find a way back",
+    "videoId": "ZTaPyXKPMFg"
   }
 ]

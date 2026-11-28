@@ -1562,5 +1562,42 @@
     "status": "posted",
     "videoId": "YjRKr2Wdbyc",
     "url": "https://youtube.com/shorts/YjRKr2Wdbyc"
+  },
+  {
+    "date": "2026-11-28",
+    "ts": "2026-11-28T16:33:14-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "hive-infiltration",
+    "angle": "game",
+    "style": "mixed",
+    "opener": "drop",
+    "title_pattern": "is_it",
+    "question_type": "what_would_you_do",
+    "comment_prompt": "Comment A or B.",
+    "question": "You wake inside a machine hive. Do you push forward or find a way back?",
+    "a": "Push forward",
+    "b": "Find a way back",
+    "footage": [
+      "clips/hive_04.mp4",
+      "clips/hive_03.mp4",
+      "clips/hive_06.mp4",
+      "hive_hivecine_380.jpg",
+      "hive_hive_ch2_20.jpg",
+      "hive_hive3_10.jpg"
+    ],
+    "hook": "You wake inside a machine hive. Push forward?",
+    "title": "Is pushing forward the only real option here?",
+    "script": "You wake inside a machine hive. Do you push forward or find a way back? The player wakes inside a machine hive as Marcus. The game has three playable chapters. The tagline is simple: the only way out is through. Hive Infiltration. Free in your browser. Link in the description. A: Push forward. B: Find a way back. Comment A or B.",
+    "script_source": "ai",
+    "note": "fact checked 10 lines, 2 retries",
+    "ai_cost_usd": 0.0546,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 33.3,
+    "file": "RSA_autopilot_2026-11-28_hive-infiltration.mp4",
+    "status": "posted",
+    "videoId": "ZTaPyXKPMFg",
+    "url": "https://youtube.com/shorts/ZTaPyXKPMFg"
   }
 ]
