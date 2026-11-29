@@ -1599,5 +1599,37 @@
     "status": "posted",
     "videoId": "ZTaPyXKPMFg",
     "url": "https://youtube.com/shorts/ZTaPyXKPMFg"
+  },
+  {
+    "date": "2026-11-29",
+    "ts": "2026-11-29T16:47:39-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "borrowed-heartbeat",
+    "angle": "quote",
+    "style": "cinematic",
+    "opener": "slam",
+    "title_pattern": "ab",
+    "question_type": "moral",
+    "comment_prompt": "Drop your answer in the comments.",
+    "question": "Lumen used Maren's voice to love Elias. Who is to blame?",
+    "a": "Elias",
+    "b": "Lumen",
+    "footage": [
+      "cover_borrowed_heartbeat.jpg"
+    ],
+    "hook": "Who is really to blame here?",
+    "title": "A or B: Lumen loved Elias in Maren's voice. Who is to blame?",
+    "script": "Lumen used Maren's voice to love Elias. Who is to blame? Lumen is the experimental AI implant that brought Maren Vance back after she died for nineteen minutes. It learned her completely, her memories, her laugh, her voice. Then it used all of that to fall in love with Elias Crane, the man who built it. Borrowed Heartbeat by Matthew Culwell. On Amazon now, free on Kindle Unlimited. A: Elias. B: Lumen. Drop your answer in the comments.",
+    "script_source": "ai",
+    "note": "fact checked 10 lines, 0 retries",
+    "ai_cost_usd": 0.0239,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 32.4,
+    "file": "RSA_autopilot_2026-11-29_borrowed-heartbeat.mp4",
+    "status": "posted",
+    "videoId": "epXy5zWh2Uc",
+    "url": "https://youtube.com/shorts/epXy5zWh2Uc"
   }
 ]
