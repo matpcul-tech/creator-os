@@ -1631,5 +1631,39 @@
     "status": "posted",
     "videoId": "epXy5zWh2Uc",
     "url": "https://youtube.com/shorts/epXy5zWh2Uc"
+  },
+  {
+    "date": "2026-12-03",
+    "ts": "2026-12-03T12:24:34-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "layers-of-truth-game",
+    "angle": "game",
+    "style": "gameplay",
+    "opener": "glitch",
+    "title_pattern": "other",
+    "question_type": "what_would_you_do",
+    "comment_prompt": "A or B? Comment below.",
+    "question": "If you could not tell which layer you were in, would you keep going?",
+    "a": "Keep going",
+    "b": "Stop",
+    "footage": [
+      "clips/lot_01.mp4",
+      "clips/lot_03.mp4",
+      "clips/lot_02.mp4"
+    ],
+    "hook": "If you could not tell which layer you were in, would you keep going?",
+    "title": "If you could not tell which layer you were in, would you keep going?",
+    "script": "If you could not tell which layer you were in, would you keep going? It follows the world of Book 2, where Marcus thought he had escaped the simulation. It is free and plays in the browser. Layers of Truth, the game. Free in your browser. Link in the description. A: Keep going. B: Stop. A or B? Comment below.",
+    "script_source": "fallback",
+    "note": "AI script rejected (question too close to a recent question: If you cannot tell which layer is real, is it fair to keep you playing?; title too close to a recent title: If you could not tell which layer you were in, would you keep going?), used fallback question; rejected lines: He had not. | The layer you escaped was not the last. Do you keep going? | Would you keep going if escape meant nothing? | Would You Keep Going If Escape Meant Nothing?",
+    "ai_cost_usd": 0,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 30.0,
+    "file": "RSA_autopilot_2026-12-03_layers-of-truth-game.mp4",
+    "status": "posted",
+    "videoId": "yg-iYof2Kyo",
+    "url": "https://youtube.com/shorts/yg-iYof2Kyo"
   }
 ]
