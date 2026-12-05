@@ -1702,5 +1702,40 @@
     "status": "posted",
     "videoId": "6IX8S4mGUac",
     "url": "https://youtube.com/shorts/6IX8S4mGUac"
+  },
+  {
+    "date": "2026-12-05",
+    "ts": "2026-12-05T16:45:31-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "life-after-the-machines",
+    "angle": "question",
+    "style": "gameplay",
+    "opener": "drop",
+    "title_pattern": "hot_take",
+    "question_type": "what_would_you_do",
+    "comment_prompt": "Pick A or B in the comments.",
+    "question": "You can read the machines harvesting humanity. Do you use that or stay invisible?",
+    "a": "Use it",
+    "b": "Stay invisible",
+    "footage": [
+      "clips/hive_06.mp4",
+      "clips/hive_08.mp4",
+      "clips/hive_05.mp4",
+      "clips/hive_03.mp4"
+    ],
+    "hook": "Would you use the gift or hide it?",
+    "title": "Hot take: staying invisible is the smarter call. Agree?",
+    "script": "You can read the machines harvesting humanity. Do you use that or stay invisible? Marcus wakes in the ruins with no memory, under a red sky. Twenty-foot war machines patrol every city. Humanity is not being exterminated. It is being harvested. Dystopia: Life After The Machines by Matthew Culwell. Free on Kindle Unlimited. A: Use it. B: Stay invisible. Pick A or B in the comments.",
+    "script_source": "ai",
+    "note": "fact checked 11 lines, 0 retries",
+    "ai_cost_usd": 0.0214,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 32.4,
+    "file": "RSA_autopilot_2026-12-05_life-after-the-machines.mp4",
+    "status": "posted",
+    "videoId": "U7r7sX5Yr6o",
+    "url": "https://youtube.com/shorts/U7r7sX5Yr6o"
   }
 ]

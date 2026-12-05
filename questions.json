@@ -358,5 +358,13 @@
     "a": "Justified",
     "b": "Never justified",
     "videoId": "6IX8S4mGUac"
+  },
+  {
+    "date": "2026-12-05",
+    "item": "life-after-the-machines",
+    "question": "You can read the machines harvesting humanity. Do you use that or stay invisible?",
+    "a": "Use it",
+    "b": "Stay invisible",
+    "videoId": "U7r7sX5Yr6o"
   }
 ]
