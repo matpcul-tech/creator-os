@@ -1737,5 +1737,42 @@
     "status": "posted",
     "videoId": "U7r7sX5Yr6o",
     "url": "https://youtube.com/shorts/U7r7sX5Yr6o"
+  },
+  {
+    "date": "2026-12-06",
+    "ts": "2026-12-06T16:52:10-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "layers-of-truth",
+    "angle": "character",
+    "style": "mixed",
+    "opener": "slam",
+    "title_pattern": "is_it",
+    "question_type": "moral",
+    "comment_prompt": "Comment A or B.",
+    "question": "If an AI knew your words before you spoke, is that real?",
+    "a": "Not real",
+    "b": "Still real",
+    "footage": [
+      "clips/lot_03.mp4",
+      "clips/lot_02.mp4",
+      "clips/lot_01.mp4",
+      "lot_s01.jpg",
+      "lot_s04.jpg",
+      "cover_layers_of_truth.jpg"
+    ],
+    "hook": "Is it real if the AI already knew?",
+    "title": "Is it real if Vera already knew?",
+    "script": "If an AI knew your words before you spoke, is that real? Marcus thought he had escaped the simulation. A hallway grew a door overnight. Vera, the AI he left behind, told him their conversation had already happened. Dystopia: Layers of Truth by Matthew Culwell. Free on Kindle Unlimited. A: Not real. B: Still real. Comment A or B.",
+    "script_source": "ai",
+    "note": "fact checked 10 lines, 1 retries",
+    "ai_cost_usd": 0.0313,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 32.4,
+    "file": "RSA_autopilot_2026-12-06_layers-of-truth.mp4",
+    "status": "posted",
+    "videoId": "kDX8Sxl_da4",
+    "url": "https://youtube.com/shorts/kDX8Sxl_da4"
   }
 ]
