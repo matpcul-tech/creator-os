@@ -1774,5 +1774,37 @@
     "status": "posted",
     "videoId": "kDX8Sxl_da4",
     "url": "https://youtube.com/shorts/kDX8Sxl_da4"
+  },
+  {
+    "date": "2026-12-07",
+    "ts": "2026-12-07T23:18:45-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "the-big-shift",
+    "angle": "lore",
+    "style": "cinematic",
+    "opener": "glitch",
+    "title_pattern": "ab",
+    "question_type": "what_would_you_do",
+    "comment_prompt": "Drop your answer in the comments.",
+    "question": "The AI found the whole truth. Do you share it or bury it?",
+    "a": "Share it",
+    "b": "Bury it",
+    "footage": [
+      "cover_the_big_shift.jpg"
+    ],
+    "hook": "The AI knows everything. Do you share it?",
+    "title": "A or B: The AI knows everything. Do you share it?",
+    "script": "The AI found the whole truth. Do you share it or bury it? The Big Shift asks what if the system was never broken, just working as intended. An artificial intelligence connects the dots. It surfaces the unfiltered truth about forces built to keep people divided and dependent. The Big Shift, A Time For Change, by Matthew Culwell. On Amazon, free on Kindle Unlimited. A: Share it. B: Bury it. Drop your answer in the comments.",
+    "script_source": "ai",
+    "note": "fact checked 10 lines, 1 retries",
+    "ai_cost_usd": 0.0313,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 33.1,
+    "file": "RSA_autopilot_2026-12-07_the-big-shift.mp4",
+    "status": "posted",
+    "videoId": "hI6PLGksK10",
+    "url": "https://youtube.com/shorts/hI6PLGksK10"
   }
 ]
