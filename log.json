@@ -1806,5 +1806,40 @@
     "status": "posted",
     "videoId": "hI6PLGksK10",
     "url": "https://youtube.com/shorts/hI6PLGksK10"
+  },
+  {
+    "date": "2026-12-08",
+    "ts": "2026-12-08T20:00:12-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "hive-infiltration",
+    "angle": "hook",
+    "style": "gameplay",
+    "opener": "flash",
+    "title_pattern": "would_you",
+    "question_type": "moral",
+    "comment_prompt": "A or B? Comment below.",
+    "question": "If the only way out is through, is it fair to call someone who keeps going brave?",
+    "a": "Yes, brave",
+    "b": "No, just trapped",
+    "footage": [
+      "clips/hive_03.mp4",
+      "clips/hive_07.mp4",
+      "clips/hive_06.mp4",
+      "clips/hive_02.mp4"
+    ],
+    "hook": "Is pushing forward through a hive actually brave?",
+    "title": "Would You Call Going Forward Brave Or Just Trapped?",
+    "script": "If the only way out is through, is it fair to call someone who keeps going brave? Marcus wakes inside a machine hive and must fight through three chapters to reach the final upload. The game is set in the world of Dystopia: Life After The Machines by Matthew Culwell. The tagline is the only way out is through. Hive Infiltration. Free in your browser. Link in the description. A: Yes, brave. B: No, just trapped. A or B? Comment below.",
+    "script_source": "ai",
+    "note": "fact checked 11 lines, 1 retries",
+    "ai_cost_usd": 0.0339,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 32.8,
+    "file": "RSA_autopilot_2026-12-08_hive-infiltration.mp4",
+    "status": "posted",
+    "videoId": "Wxjzu4BHl-g",
+    "url": "https://youtube.com/shorts/Wxjzu4BHl-g"
   }
 ]
