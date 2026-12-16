@@ -390,5 +390,13 @@
     "a": "Yes, brave",
     "b": "No, just trapped",
     "videoId": "Wxjzu4BHl-g"
+  },
+  {
+    "date": "2026-12-16",
+    "item": "borrowed-heartbeat",
+    "question": "The implant learned her voice and loved you. Do you confess?",
+    "a": "Confess",
+    "b": "Protect her",
+    "videoId": "gIKI9YszOeQ"
   }
 ]
