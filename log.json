@@ -1873,5 +1873,42 @@
     "status": "posted",
     "videoId": "gIKI9YszOeQ",
     "url": "https://youtube.com/shorts/gIKI9YszOeQ"
+  },
+  {
+    "date": "2026-12-17",
+    "ts": "2026-12-17T14:41:50-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "layers-of-truth-game",
+    "angle": "question",
+    "style": "mixed",
+    "opener": "slam",
+    "title_pattern": "is_it",
+    "question_type": "moral",
+    "comment_prompt": "Pick A or B in the comments.",
+    "question": "If you cannot prove which layer you are in, is it still yours?",
+    "a": "Still yours",
+    "b": "Not yours",
+    "footage": [
+      "clips/lot_01.mp4",
+      "clips/lot_03.mp4",
+      "clips/lot_02.mp4",
+      "lot_s03.jpg",
+      "lot_s06.jpg",
+      "lot_s01.jpg"
+    ],
+    "hook": "Is the layer you are in yours?",
+    "title": "Is the layer you are in really yours to own?",
+    "script": "If you cannot prove which layer you are in, is it still yours? Layers of Truth is a free browser game set in the world of Dystopia: Layers of Truth by Matthew Culwell. Marcus believed he had escaped the simulation. The tagline asks which layer you are in. Layers of Truth, the game. Free in your browser. Link in the description. A: Still yours. B: Not yours. Pick A or B in the comments.",
+    "script_source": "ai",
+    "note": "fact checked 10 lines, 2 retries",
+    "ai_cost_usd": 0.0417,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 33.6,
+    "file": "RSA_autopilot_2026-12-17_layers-of-truth-game.mp4",
+    "status": "posted",
+    "videoId": "SvNnBxNQGwI",
+    "url": "https://youtube.com/shorts/SvNnBxNQGwI"
   }
 ]

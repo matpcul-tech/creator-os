@@ -398,5 +398,13 @@
     "a": "Confess",
     "b": "Protect her",
     "videoId": "gIKI9YszOeQ"
+  },
+  {
+    "date": "2026-12-17",
+    "item": "layers-of-truth-game",
+    "question": "If you cannot prove which layer you are in, is it still yours?",
+    "a": "Still yours",
+    "b": "Not yours",
+    "videoId": "SvNnBxNQGwI"
   }
 ]
