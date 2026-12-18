@@ -1910,5 +1910,40 @@
     "status": "posted",
     "videoId": "SvNnBxNQGwI",
     "url": "https://youtube.com/shorts/SvNnBxNQGwI"
+  },
+  {
+    "date": "2026-12-18",
+    "ts": "2026-12-18T14:44:09-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "dystopia-the-waking",
+    "angle": "hook",
+    "style": "gameplay",
+    "opener": "glitch",
+    "title_pattern": "ab",
+    "question_type": "what_would_you_do",
+    "comment_prompt": "Comment A or B.",
+    "question": "You have a pulse rifle and orders. Do you trust either?",
+    "a": "Trust both",
+    "b": "Trust neither",
+    "footage": [
+      "clips/waking_02.mp4",
+      "clips/waking_04.mp4",
+      "clips/waking_01.mp4",
+      "clips/waking_03.mp4"
+    ],
+    "hook": "You have orders and a weapon. Trust them?",
+    "title": "A or B: You have orders and a weapon. Trust them?",
+    "script": "You have a pulse rifle and orders. Do you trust either? Marcus comes to tasting copper, a pulse rifle already in his hands. Someone has told him to head for the river. Humanity is not being exterminated. It is being harvested. Dystopia, The Waking. Free in your browser. Link in the description. A: Trust both. B: Trust neither. Comment A or B.",
+    "script_source": "ai",
+    "note": "fact checked 11 lines, 1 retries",
+    "ai_cost_usd": 0.0335,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 32.4,
+    "file": "RSA_autopilot_2026-12-18_dystopia-the-waking.mp4",
+    "status": "posted",
+    "videoId": "vdMyPnOs_KM",
+    "url": "https://youtube.com/shorts/vdMyPnOs_KM"
   }
 ]

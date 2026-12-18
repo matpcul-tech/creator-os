@@ -406,5 +406,13 @@
     "a": "Still yours",
     "b": "Not yours",
     "videoId": "SvNnBxNQGwI"
+  },
+  {
+    "date": "2026-12-18",
+    "item": "dystopia-the-waking",
+    "question": "You have a pulse rifle and orders. Do you trust either?",
+    "a": "Trust both",
+    "b": "Trust neither",
+    "videoId": "vdMyPnOs_KM"
   }
 ]
