@@ -1945,5 +1945,42 @@
     "status": "posted",
     "videoId": "vdMyPnOs_KM",
     "url": "https://youtube.com/shorts/vdMyPnOs_KM"
+  },
+  {
+    "date": "2026-12-19",
+    "ts": "2026-12-19T13:55:44-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "life-after-the-machines",
+    "angle": "hook",
+    "style": "mixed",
+    "opener": "flash",
+    "title_pattern": "would_you",
+    "question_type": "moral",
+    "comment_prompt": "Drop your answer in the comments.",
+    "question": "Machines are harvesting humanity. Do you join the resistance or hide?",
+    "a": "Join the resistance",
+    "b": "Hide and survive",
+    "footage": [
+      "clips/hive_04.mp4",
+      "clips/hive_07.mp4",
+      "clips/hive_02.mp4",
+      "hive_hive_rise_300.jpg",
+      "hive_hive_rise_100.jpg",
+      "cover_life_after_the_machines.jpg"
+    ],
+    "hook": "Machines are harvesting humanity. Do you join the resistance or hide?",
+    "title": "Would you choose Join the resistance or Hide and survive?",
+    "script": "Machines are harvesting humanity. Do you join the resistance or hide? Marcus wakes in the ruins with no memory. Twenty-foot war machines patrol every city. Marcus is pulled into the resistance. He discovers he can read the machines. Dystopia: Life After The Machines by Matthew Culwell. Free on Kindle Unlimited. A: Join the resistance. B: Hide and survive. Drop your answer in the comments.",
+    "script_source": "fallback",
+    "note": "AI script rejected (question must be 5 to 18 words), used fallback question",
+    "ai_cost_usd": 0,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 33.9,
+    "file": "RSA_autopilot_2026-12-19_life-after-the-machines.mp4",
+    "status": "posted",
+    "videoId": "cBgaBsWzUh4",
+    "url": "https://youtube.com/shorts/cBgaBsWzUh4"
   }
 ]

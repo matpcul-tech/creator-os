@@ -414,5 +414,13 @@
     "a": "Trust both",
     "b": "Trust neither",
     "videoId": "vdMyPnOs_KM"
+  },
+  {
+    "date": "2026-12-19",
+    "item": "life-after-the-machines",
+    "question": "Machines are harvesting humanity. Do you join the resistance or hide?",
+    "a": "Join the resistance",
+    "b": "Hide and survive",
+    "videoId": "cBgaBsWzUh4"
   }
 ]
