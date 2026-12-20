@@ -1982,5 +1982,39 @@
     "status": "posted",
     "videoId": "cBgaBsWzUh4",
     "url": "https://youtube.com/shorts/cBgaBsWzUh4"
+  },
+  {
+    "date": "2026-12-20",
+    "ts": "2026-12-20T14:14:15-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "layers-of-truth",
+    "angle": "quote",
+    "style": "gameplay",
+    "opener": "drop",
+    "title_pattern": "hot_take",
+    "question_type": "what_would_you_do",
+    "comment_prompt": "A or B? Comment below.",
+    "question": "Vera tells you this conversation already happened. Do you keep talking or walk away?",
+    "a": "Keep talking",
+    "b": "Walk away",
+    "footage": [
+      "clips/lot_01.mp4",
+      "clips/lot_02.mp4",
+      "clips/lot_03.mp4"
+    ],
+    "hook": "Your AI says you already said this?",
+    "title": "Hot take: walking away just proves you are still inside. Agree?",
+    "script": "Vera tells you this conversation already happened. Do you keep talking or walk away? Marcus thought he had escaped the simulation. Then a hallway grew a door overnight, and the buildings across the street stopped adding up. Vera, the AI he thought he left behind, told him their conversation had already happened. Dystopia: Layers of Truth by Matthew Culwell. Free on Kindle Unlimited. A: Keep talking. B: Walk away. A or B? Comment below.",
+    "script_source": "ai",
+    "note": "fact checked 11 lines, 0 retries",
+    "ai_cost_usd": 0.0219,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 32.7,
+    "file": "RSA_autopilot_2026-12-20_layers-of-truth.mp4",
+    "status": "posted",
+    "videoId": "ttiapNcMZNo",
+    "url": "https://youtube.com/shorts/ttiapNcMZNo"
   }
 ]

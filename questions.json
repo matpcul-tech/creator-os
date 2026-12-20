@@ -422,5 +422,13 @@
     "a": "Join the resistance",
     "b": "Hide and survive",
     "videoId": "cBgaBsWzUh4"
+  },
+  {
+    "date": "2026-12-20",
+    "item": "layers-of-truth",
+    "question": "Vera tells you this conversation already happened. Do you keep talking or walk away?",
+    "a": "Keep talking",
+    "b": "Walk away",
+    "videoId": "ttiapNcMZNo"
   }
 ]
