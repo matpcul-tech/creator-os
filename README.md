@@ -1,6 +1,8 @@
 # Creator OS
 
-The creator's operating system. Plan, write, schedule, and grow — all powered by Claude Opus 4.7.
+A creator workspace for planning, writing, producing, and tracking content, with AI writing powered by Claude.
+
+**Live site:** [creatorai-os.vercel.app](https://creatorai-os.vercel.app). The public landing page is a waitlist ("In private testing. Early access by waitlist."); the workspace is behind the owner login.
 
 ## What's inside
 
@@ -8,7 +10,7 @@ The creator's operating system. Plan, write, schedule, and grow — all powered 
 |---|---|
 | **Onboarding** | 5-step wizard: identity, niche, audience, platforms, voice (paste samples → AI extracts your style), goals |
 | **Dashboard** | Live counts of ideas / drafts / scheduled / published, revenue this month, audience size, upcoming items |
-| **Ideas** | AI-generated idea bank, niche-aware, scored 1–10. Promote any idea to a draft in the planner. |
+| **Ideas** | AI-generated idea bank, niche-aware, scored 1 to 10. Promote any idea to a draft in the planner. |
 | **Planner (Kanban)** | Idea → Draft → Scheduled → Published columns with click-to-edit drawer (title, hook, CTA, master draft, platforms, schedule, notes) |
 | **Calendar** | Monthly calendar view of every scheduled + published piece, color-coded by platform |
 | **Studio** | Streaming AI script writer: pick a title + platform, Claude streams the script live. One-click adapt to other platforms (write once, post everywhere). Save to planner. |
@@ -23,9 +25,9 @@ The creator's operating system. Plan, write, schedule, and grow — all powered 
 
 - **Next.js 14** (App Router) + **TypeScript** + **React 18**
 - **Tailwind v3** + **framer-motion** + **lucide-react**
-- **Postgres** via Prisma — works with any `postgres://` URL (Vercel Postgres, Neon, Supabase, RDS, local)
+- **Postgres** via Prisma, works with any `postgres://` URL (Vercel Postgres, Neon, Supabase, RDS, local)
 - **@anthropic-ai/sdk 0.91+** with Opus 4.7, adaptive thinking, output_config, prompt caching
-- **HeyGen v3 API** for talking-head video rendering with the creator's own cloned avatar + voice (optional — set `HEYGEN_API_KEY` to enable)
+- **HeyGen v3 API** for talking-head video rendering with the creator's own cloned avatar + voice (optional, set `HEYGEN_API_KEY` to enable)
 
 ## Setup
 
@@ -40,7 +42,7 @@ npm install
 
 # 3. Configure
 cp .env.example .env.local
-# edit .env.local — set ANTHROPIC_API_KEY, DATABASE_URL,
+# edit .env.local, set ANTHROPIC_API_KEY, DATABASE_URL,
 # APP_PASSWORD (the password you'll sign in with),
 # and APP_SESSION_SECRET (generate one with `openssl rand -base64 32`).
 
@@ -52,12 +54,12 @@ npm run db:seed
 npm run dev
 ```
 
-Open http://localhost:3000 — the marketing landing page is at `/`, the app is at `/dashboard` (or `/onboarding` on first run).
+Open http://localhost:3000, the marketing landing page is at `/`, the app is at `/dashboard` (or `/onboarding` on first run).
 
 ### Deploying to Vercel
 
 1. **Storage** tab in your Vercel project → connect a Postgres database
-   (Neon, Vercel Postgres, Supabase — any provider with a `postgres://`
+   (Neon, Vercel Postgres, Supabase, any provider with a `postgres://`
    URL). Make sure the resulting env var is named exactly `DATABASE_URL`
    (clear any "Custom Prefix" Vercel offers).
 2. Set the other env vars manually: `ANTHROPIC_API_KEY`, `APP_PASSWORD`,
@@ -81,29 +83,29 @@ the AI routes are rate-limited (30 / minute / IP) as defense in depth.
 
 Every AI route in `/api/ai/*` uses this helper:
 
-- `/api/ai/ideas` — JSON-mode batch idea generation (1–20 at a time)
-- `/api/ai/script` — **streaming** script writer
-- `/api/ai/adapt` — multi-platform adaptation (write once → variants for X / IG / TikTok / LinkedIn / etc., respecting per-platform character limits and conventions)
-- `/api/ai/voice` — analyze writing samples → extract traits + keywords + do-not-use list, persist to `Brand`
-- `/api/ai/hooks` — generate hook variations for a topic
-- `/api/ai/video` — submit a script to HeyGen for avatar video rendering (async)
-- `/api/ai/video/[id]` — poll a HeyGen render, writes the MP4 url back onto the content piece when complete
-- `/api/heygen` — list the avatars + voices on your HeyGen account, save the chosen ids to `Profile`
+- `/api/ai/ideas`, JSON-mode batch idea generation (1 to 20 at a time)
+- `/api/ai/script`, **streaming** script writer
+- `/api/ai/adapt`, multi-platform adaptation (write once → variants for X / IG / TikTok / LinkedIn / etc., respecting per-platform character limits and conventions)
+- `/api/ai/voice`, analyze writing samples → extract traits + keywords + do-not-use list, persist to `Brand`
+- `/api/ai/hooks`, generate hook variations for a topic
+- `/api/ai/video`, submit a script to HeyGen for avatar video rendering (async)
+- `/api/ai/video/[id]`, poll a HeyGen render, writes the MP4 url back onto the content piece when complete
+- `/api/heygen`, list the avatars + voices on your HeyGen account, save the chosen ids to `Profile`
 
 Model: `claude-opus-4-7` with `thinking: { type: "adaptive" }` and `effort: "high"` (or `xhigh` for the streaming script writer).
 
 ## Data model (Prisma)
 
-Single-user — `Profile` and `Brand` are singletons, everything else is a normal table.
+Single-user, `Profile` and `Brand` are singletons, everything else is a normal table.
 
-- `Profile` — your identity, niche, audience, voice, platforms, goals, cadence
-- `Brand` — colors, fonts, taglines, voice rules, do-not-use list
-- `Idea` — content seeds (manual or AI-generated)
-- `ContentPiece` — moves through `idea → draft → scheduled → published`
-- `Sponsor` — 7-stage pipeline
-- `RevenueEntry` — per-event revenue log
-- `Contact` — audience CRM
-- `AnalyticsSnapshot` — per-piece, per-platform stat snapshots
+- `Profile`, your identity, niche, audience, voice, platforms, goals, cadence
+- `Brand`, colors, fonts, taglines, voice rules, do-not-use list
+- `Idea`, content seeds (manual or AI-generated)
+- `ContentPiece`, moves through `idea → draft → scheduled → published`
+- `Sponsor`, 7-stage pipeline
+- `RevenueEntry`, per-event revenue log
+- `Contact`, audience CRM
+- `AnalyticsSnapshot`, per-piece, per-platform stat snapshots
 
 ## Scripts
 
@@ -119,5 +121,5 @@ Single-user — `Profile` and `Brand` are singletons, everything else is a norma
 
 ## Notes
 
-- This is a **single-user app** by design — protected by a single workspace password (`APP_PASSWORD`). Swap the gate for NextAuth/Clerk/Supabase if you ever need multi-user support.
-- The marketing page at `/` is preserved from the original CreatorAI scaffold — unchanged, ready to ship as your landing page.
+- This is a **single-user app** by design, protected by a single workspace password (`APP_PASSWORD`). Swap the gate for NextAuth/Clerk/Supabase if you ever need multi-user support.
+- The marketing page at `/` is preserved from the original CreatorAI scaffold, unchanged, ready to ship as your landing page.
