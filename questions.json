@@ -430,5 +430,13 @@
     "a": "Keep talking",
     "b": "Walk away",
     "videoId": "ttiapNcMZNo"
+  },
+  {
+    "date": "2026-12-21",
+    "item": "the-big-shift",
+    "question": "Is it fair to call the system broken if it was built this way?",
+    "a": "Not broken",
+    "b": "Still wrong",
+    "videoId": "c7RzsANSWls"
   }
 ]
