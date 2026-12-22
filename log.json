@@ -2048,5 +2048,42 @@
     "status": "posted",
     "videoId": "c7RzsANSWls",
     "url": "https://youtube.com/shorts/c7RzsANSWls"
+  },
+  {
+    "date": "2026-12-22",
+    "ts": "2026-12-22T15:52:24-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "hive-infiltration",
+    "angle": "lore",
+    "style": "mixed",
+    "opener": "glitch",
+    "title_pattern": "ab",
+    "question_type": "what_would_you_do",
+    "comment_prompt": "Pick A or B in the comments.",
+    "question": "You are inside a machine hive. Do you push to the final upload?",
+    "a": "Push through",
+    "b": "Find another way",
+    "footage": [
+      "clips/hive_05.mp4",
+      "clips/hive_07.mp4",
+      "clips/hive_08.mp4",
+      "hive_hivecine_380.jpg",
+      "hive_hive_ch2_20.jpg",
+      "hive_hive3_10.jpg"
+    ],
+    "hook": "Do you push to the final upload?",
+    "title": "A or B: Do you push to the final upload?",
+    "script": "You are inside a machine hive. Do you push to the final upload? Hive Infiltration is a free browser game by Matthew Culwell. You wake inside a machine hive as Marcus and fight through the Processing Center. The only way out is through. Hive Infiltration. Free in your browser. Link in the description. A: Push through. B: Find another way. Pick A or B in the comments.",
+    "script_source": "ai",
+    "note": "fact checked 10 lines, 1 retries",
+    "ai_cost_usd": 0.0315,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 32.2,
+    "file": "RSA_autopilot_2026-12-22_hive-infiltration.mp4",
+    "status": "posted",
+    "videoId": "sZ4lhjo-hTc",
+    "url": "https://youtube.com/shorts/sZ4lhjo-hTc"
   }
 ]

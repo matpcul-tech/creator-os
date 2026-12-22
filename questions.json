@@ -438,5 +438,13 @@
     "a": "Not broken",
     "b": "Still wrong",
     "videoId": "c7RzsANSWls"
+  },
+  {
+    "date": "2026-12-22",
+    "item": "hive-infiltration",
+    "question": "You are inside a machine hive. Do you push to the final upload?",
+    "a": "Push through",
+    "b": "Find another way",
+    "videoId": "sZ4lhjo-hTc"
   }
 ]
