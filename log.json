@@ -2117,5 +2117,39 @@
     "status": "posted",
     "videoId": "uhbcZbcVWRE",
     "url": "https://youtube.com/shorts/uhbcZbcVWRE"
+  },
+  {
+    "date": "2026-12-24",
+    "ts": "2026-12-24T15:24:08-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "layers-of-truth-game",
+    "angle": "game",
+    "style": "gameplay",
+    "opener": "drop",
+    "title_pattern": "hot_take",
+    "question_type": "what_would_you_do",
+    "comment_prompt": "Drop your answer in the comments.",
+    "question": "If you escaped the simulation but could not prove it, would you go back in?",
+    "a": "Go back in",
+    "b": "Stay out",
+    "footage": [
+      "clips/lot_01.mp4",
+      "clips/lot_03.mp4",
+      "clips/lot_02.mp4"
+    ],
+    "hook": "Would you go back in to find out?",
+    "title": "Hot take: staying out is the only sane move. Agree?",
+    "script": "If you escaped the simulation but could not prove it, would you go back in? Marcus thought he had escaped the simulation. Layers of Truth is a free browser game set in that same world, playable right in your browser. Which layer are you in? Layers of Truth, the game. Free in your browser. Link in the description. A: Go back in. B: Stay out. Drop your answer in the comments.",
+    "script_source": "ai",
+    "note": "fact checked 10 lines, 1 retries",
+    "ai_cost_usd": 0.0425,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 33.5,
+    "file": "RSA_autopilot_2026-12-24_layers-of-truth-game.mp4",
+    "status": "posted",
+    "videoId": "mr6zY9af9FE",
+    "url": "https://youtube.com/shorts/mr6zY9af9FE"
   }
 ]
