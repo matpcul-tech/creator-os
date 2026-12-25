@@ -2151,5 +2151,42 @@
     "status": "posted",
     "videoId": "mr6zY9af9FE",
     "url": "https://youtube.com/shorts/mr6zY9af9FE"
+  },
+  {
+    "date": "2026-12-25",
+    "ts": "2026-12-25T15:27:03-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "dystopia-the-waking",
+    "angle": "question",
+    "style": "mixed",
+    "opener": "slam",
+    "title_pattern": "is_it",
+    "question_type": "moral",
+    "comment_prompt": "A or B? Comment below.",
+    "question": "If the machines are keeping humanity alive to harvest it, is that a mercy or a crime?",
+    "a": "A mercy",
+    "b": "A crime",
+    "footage": [
+      "clips/waking_01.mp4",
+      "clips/waking_03.mp4",
+      "clips/waking_04.mp4",
+      "hive_hivecine_200.jpg",
+      "hive_hive_rise_100.jpg",
+      "hive_hivecine_560.jpg"
+    ],
+    "hook": "Is keeping humans alive to harvest them mercy?",
+    "title": "Is Keeping Humans Alive To Harvest Them A Mercy?",
+    "script": "If the machines are keeping humanity alive to harvest it, is that a mercy or a crime? Humanity is not being exterminated. It is being harvested. Marcus wakes tasting copper, pulse rifle ready, with orders to head for the river. Dystopia: The Waking is a free browser game by Matthew Culwell. Dystopia, The Waking. Free in your browser. Link in the description. A: A mercy. B: A crime. A or B? Comment below.",
+    "script_source": "ai",
+    "note": "fact checked 11 lines, 1 retries",
+    "ai_cost_usd": 0.0338,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 32.9,
+    "file": "RSA_autopilot_2026-12-25_dystopia-the-waking.mp4",
+    "status": "posted",
+    "videoId": "srakKjcwJWY",
+    "url": "https://youtube.com/shorts/srakKjcwJWY"
   }
 ]
