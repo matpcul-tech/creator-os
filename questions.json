@@ -470,5 +470,13 @@
     "a": "A mercy",
     "b": "A crime",
     "videoId": "srakKjcwJWY"
+  },
+  {
+    "date": "2026-12-26",
+    "item": "life-after-the-machines",
+    "question": "If you could read the machines, would you fight them or run?",
+    "a": "Fight",
+    "b": "Run",
+    "videoId": "cb16pODA2-M"
   }
 ]

@@ -2188,5 +2188,40 @@
     "status": "posted",
     "videoId": "srakKjcwJWY",
     "url": "https://youtube.com/shorts/srakKjcwJWY"
+  },
+  {
+    "date": "2026-12-26",
+    "ts": "2026-12-26T14:15:59-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "life-after-the-machines",
+    "angle": "lore",
+    "style": "gameplay",
+    "opener": "glitch",
+    "title_pattern": "ab",
+    "question_type": "what_would_you_do",
+    "comment_prompt": "Tell me in the comments.",
+    "question": "If you could read the machines, would you fight them or run?",
+    "a": "Fight",
+    "b": "Run",
+    "footage": [
+      "clips/waking_02.mp4",
+      "clips/hive_08.mp4",
+      "clips/hive_04.mp4",
+      "clips/hive_06.mp4"
+    ],
+    "hook": "If you could read the machines, would you fight them or run?",
+    "title": "A or B: If you could read the machines, would you fight them or run?",
+    "script": "If you could read the machines, would you fight them or run? Marcus wakes in the ruins with no memory. Twenty-foot war machines patrol every city. Marcus is pulled into the resistance. He discovers he can read the machines. Dystopia: Life After The Machines by Matthew Culwell. Free on Kindle Unlimited. A: Fight. B: Run. Tell me in the comments.",
+    "script_source": "fallback",
+    "note": "AI script rejected (question must be 5 to 18 words), used fallback question; rejected lines: On Amazon, free on Kindle Unlimited. | Marcus can read the machines but the resistance does not know. Do you hand them that power?",
+    "ai_cost_usd": 0,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 32.2,
+    "file": "RSA_autopilot_2026-12-26_life-after-the-machines.mp4",
+    "status": "posted",
+    "videoId": "cb16pODA2-M",
+    "url": "https://youtube.com/shorts/cb16pODA2-M"
   }
 ]
