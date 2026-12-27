@@ -478,5 +478,13 @@
     "a": "Fight",
     "b": "Run",
     "videoId": "cb16pODA2-M"
+  },
+  {
+    "date": "2026-12-27",
+    "item": "layers-of-truth",
+    "question": "If an AI told you a conversation already happened, is continuing it real?",
+    "a": "Still real",
+    "b": "Already hollow",
+    "videoId": "gsL9MZLZcdg"
   }
 ]

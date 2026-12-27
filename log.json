@@ -2223,5 +2223,42 @@
     "status": "posted",
     "videoId": "cb16pODA2-M",
     "url": "https://youtube.com/shorts/cb16pODA2-M"
+  },
+  {
+    "date": "2026-12-27",
+    "ts": "2026-12-27T14:52:43-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "layers-of-truth",
+    "angle": "question",
+    "style": "mixed",
+    "opener": "flash",
+    "title_pattern": "would_you",
+    "question_type": "moral",
+    "comment_prompt": "Pick A or B in the comments.",
+    "question": "If an AI told you a conversation already happened, is continuing it real?",
+    "a": "Still real",
+    "b": "Already hollow",
+    "footage": [
+      "clips/lot_02.mp4",
+      "clips/lot_01.mp4",
+      "clips/lot_03.mp4",
+      "lot_s01.jpg",
+      "lot_s04.jpg",
+      "cover_layers_of_truth.jpg"
+    ],
+    "hook": "Is a conversation real if it already happened?",
+    "title": "Would You Keep Talking If Vera Said It Already Happened?",
+    "script": "If an AI told you a conversation already happened, is continuing it real? Marcus thought he had escaped the simulation. Then the buildings across the street stopped adding up, and a hallway grew a door overnight. Vera told him their conversation had already happened. Dystopia: Layers of Truth by Matthew Culwell. Free on Kindle Unlimited. A: Still real. B: Already hollow. Pick A or B in the comments.",
+    "script_source": "ai",
+    "note": "fact checked 10 lines, 1 retries",
+    "ai_cost_usd": 0.0426,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 33.0,
+    "file": "RSA_autopilot_2026-12-27_layers-of-truth.mp4",
+    "status": "posted",
+    "videoId": "gsL9MZLZcdg",
+    "url": "https://youtube.com/shorts/gsL9MZLZcdg"
   }
 ]
