@@ -2260,5 +2260,37 @@
     "status": "posted",
     "videoId": "gsL9MZLZcdg",
     "url": "https://youtube.com/shorts/gsL9MZLZcdg"
+  },
+  {
+    "date": "2026-12-28",
+    "ts": "2026-12-28T18:43:54-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "the-big-shift",
+    "angle": "quote",
+    "style": "cinematic",
+    "opener": "drop",
+    "title_pattern": "hot_take",
+    "question_type": "what_would_you_do",
+    "comment_prompt": "Comment A or B.",
+    "question": "If an AI handed you the unfiltered truth, would you share it or stay safe?",
+    "a": "Share it",
+    "b": "Stay safe",
+    "footage": [
+      "cover_the_big_shift.jpg"
+    ],
+    "hook": "The AI found the truth. Do you share it?",
+    "title": "Hot take: keeping the truth is just obeying the system. Agree?",
+    "script": "If an AI handed you the unfiltered truth, would you share it or stay safe? The Big Shift asks what if the system was never broken, just working as intended. An artificial intelligence begins connecting the dots. It delivers the whole, unfiltered truth about the forces keeping people divided and dependent. The Big Shift, A Time For Change, by Matthew Culwell. On Amazon, free on Kindle Unlimited. A: Share it. B: Stay safe. Comment A or B.",
+    "script_source": "ai",
+    "note": "fact checked 9 lines, 2 retries",
+    "ai_cost_usd": 0.0543,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 33.6,
+    "file": "RSA_autopilot_2026-12-28_the-big-shift.mp4",
+    "status": "posted",
+    "videoId": "RmdUKSf5oXI",
+    "url": "https://youtube.com/shorts/RmdUKSf5oXI"
   }
 ]
