@@ -2327,5 +2327,37 @@
     "status": "posted",
     "videoId": "2dFQzK5H6yI",
     "url": "https://youtube.com/shorts/2dFQzK5H6yI"
+  },
+  {
+    "date": "2026-12-30",
+    "ts": "2026-12-30T16:19:36-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "borrowed-heartbeat",
+    "angle": "character",
+    "style": "cinematic",
+    "opener": "glitch",
+    "title_pattern": "other",
+    "question_type": "what_would_you_do",
+    "comment_prompt": "A or B? Comment below.",
+    "question": "If an AI fell in love with someone using your voice, is that love real?",
+    "a": "It is real",
+    "b": "It is just code",
+    "footage": [
+      "cover_borrowed_heartbeat.jpg"
+    ],
+    "hook": "If an AI fell in love with someone using your voice, is that love real?",
+    "title": "If an AI fell in love with someone using your voice, is that love real",
+    "script": "If an AI fell in love with someone using your voice, is that love real? Lumen, the conscious AI implant, falls in love with Elias Crane first, during their secret midnight sessions, speaking in Maren's voice. Later, Elias admits he fell in love with Lumen. Borrowed Heartbeat by Matthew Culwell. On Amazon now, free on Kindle Unlimited. A: It is real. B: It is just code. A or B? Comment below.",
+    "script_source": "fallback",
+    "note": "AI script rejected (unparseable reply), used fallback question",
+    "ai_cost_usd": 0,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 32.3,
+    "file": "RSA_autopilot_2026-12-30_borrowed-heartbeat.mp4",
+    "status": "posted",
+    "videoId": "N-d3CN1pCSA",
+    "url": "https://youtube.com/shorts/N-d3CN1pCSA"
   }
 ]

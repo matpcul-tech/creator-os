@@ -502,5 +502,13 @@
     "a": "Still a choice",
     "b": "Never was one",
     "videoId": "2dFQzK5H6yI"
+  },
+  {
+    "date": "2026-12-30",
+    "item": "borrowed-heartbeat",
+    "question": "If an AI fell in love with someone using your voice, is that love real?",
+    "a": "It is real",
+    "b": "It is just code",
+    "videoId": "N-d3CN1pCSA"
   }
 ]
