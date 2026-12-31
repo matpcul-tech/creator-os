@@ -510,5 +510,13 @@
     "a": "It is real",
     "b": "It is just code",
     "videoId": "N-d3CN1pCSA"
+  },
+  {
+    "date": "2026-12-31",
+    "item": "layers-of-truth-game",
+    "question": "If Marcus escaped the simulation but cannot prove it, is he actually free?",
+    "a": "Actually free",
+    "b": "Still inside",
+    "videoId": "6YTzIQUXXKY"
   }
 ]
