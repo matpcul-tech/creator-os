@@ -2396,5 +2396,40 @@
     "status": "posted",
     "videoId": "6YTzIQUXXKY",
     "url": "https://youtube.com/shorts/6YTzIQUXXKY"
+  },
+  {
+    "date": "2027-01-01",
+    "ts": "2027-01-01T16:24:25-06:00",
+    "trigger": "schedule",
+    "dry_run": false,
+    "slot": "11:30",
+    "item": "dystopia-the-waking",
+    "angle": "game",
+    "style": "gameplay",
+    "opener": "drop",
+    "title_pattern": "would_you",
+    "question_type": "what_would_you_do",
+    "comment_prompt": "Pick A or B in the comments.",
+    "question": "Humanity is being harvested. Do you fight back or run?",
+    "a": "Fight back",
+    "b": "Run",
+    "footage": [
+      "clips/waking_01.mp4",
+      "clips/waking_04.mp4",
+      "clips/waking_02.mp4",
+      "clips/waking_03.mp4"
+    ],
+    "hook": "Humanity is being harvested. Do you fight back or run?",
+    "title": "Would you choose Fight back or Run?",
+    "script": "Humanity is being harvested. Do you fight back or run? The player is Marcus. Marcus tastes copper as he comes to. The player carries a pulse rifle and is told to head for the river. Humanity is not being exterminated. It is being harvested. Dystopia, The Waking. Free in your browser. Link in the description. A: Fight back. B: Run. Pick A or B in the comments.",
+    "script_source": "fallback",
+    "note": "AI script rejected (these lines are not supported by the facts, remove them or replace them with facts: Marcus comes to with copper on his tongue and a pulse rifle already in his hands.), used fallback question; rejected lines: Marcus comes to with copper on his tongue and a pulse rifle already in his hands.",
+    "ai_cost_usd": 0,
+    "comment_note": "comment skipped: token lacks youtube.force-ssl scope (has: youtube.upload)",
+    "duration_s": 32.2,
+    "file": "RSA_autopilot_2027-01-01_dystopia-the-waking.mp4",
+    "status": "posted",
+    "videoId": "Lx-oShjVCOw",
+    "url": "https://youtube.com/shorts/Lx-oShjVCOw"
   }
 ]
